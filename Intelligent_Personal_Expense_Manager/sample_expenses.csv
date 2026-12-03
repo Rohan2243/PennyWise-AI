@@ -1,0 +1,6 @@
+date,description,amount,category,payment_method,note
+2026-12-01,Campus lunch,180,Food,UPI,
+2026-12-02,Bus pass,450,Transport,UPI,
+2026-12-02,Notebook and pens,220,Education,Cash,
+2026-12-03,Mobile recharge,299,Bills,UPI,
+2026-12-03,Online headphones,1499,Shopping,Card,
